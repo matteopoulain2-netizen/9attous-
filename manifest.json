@@ -1,0 +1,22 @@
+{
+  "name": "9attous, le tunisien",
+  "short_name": "9attous",
+  "description": "Comprendre et parler le tunisien de tous les jours, depuis le français.",
+  "lang": "fr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1B6FCB",
+  "theme_color": "#1B6FCB",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
